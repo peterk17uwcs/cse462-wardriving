@@ -1,0 +1,39 @@
+# SSIDs leaked from device probe requests
+# Total probe requests captured:     5,323
+# Probes containing an SSID:         2,711
+# Unique leaked SSIDs:               114
+# Note: counts represent total leak events, not unique devices.
+# A single device may leak the same SSID many times.
+
+ count  ssid
+------  ----------------------------------------
+  1619  University of Washington
+   654  eduroam
+    39  TMobileWingman
+    32  UW MPSK
+    26  54353076DCD2
+    25  HHC
+    25  DIRECT-
+    21  DIRECT-BMW 96084
+    12  HP-Print-90-LaserJet 1102
+    10  SDD Household
+     7  Video
+     7  WUNDERGROUND-5G
+     7  MySVC
+     7  Kia_SWRR
+     7  TEST-STA
+     7  ASUS-xiaoyinshi
+     6  SNOOZE
+     5  HP-Print-DA-ENVY 4500 series
+     5  GCwall
+     5  Whidbey Coffee
+     5  Whole Foods Market
+     5  Hide Four Wide
+     5  Nan Hot Pot - Guest
+     4  Genesis
+     4  SAE2
+     4  IrwinsBakery
+     4  happypancake
+     4  @Gearhouse Guest 4-Hour WiFi
+     4  HAGGEN_FREE_WIFI
+     4  spl-public

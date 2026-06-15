@@ -1,0 +1,57 @@
+============================================================
+WARDRIVING SURVEY SUMMARY STATISTICS
+============================================================
+
+Source file: wifi_log_campus_walk_20260607_190231_merged.csv
+
+--- Raw capture totals ---
+Total frames captured:                  20,009
+Unique transmitter MACs (BSSIDs):       5,486
+  Note: includes both APs and client devices.
+
+--- APs (from beacon frames) ---
+Total beacon frames:                    12,274
+Unique APs (beacon-derived):            1,559
+  UW-affiliated APs:                    1,252 (80.3%)
+  Non-UW APs:                           307 (19.7%)
+Unique non-empty SSIDs (from APs):      242
+Channels covered:                       [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+
+--- Client devices (from probe requests) ---
+Total probe requests:                   5,323
+Unique device MACs probing:             3,718
+  Randomized:                           3,476 (93.5%)
+  Real (likely older devices):          242 (6.5%)
+Probe requests containing SSID:         2,711
+Unique leaked SSIDs:                    114
+
+--- RSSI statistics (peak per AP, beacons only) ---
+  Strongest:     -51 dBm
+  Weakest:       -97 dBm
+  Median:        -87 dBm
+  Mean:         -84.8 dBm
+
+--- Frame subtype breakdown ---
+  beacon                 12,274
+  probe_request           5,323
+  probe_response          1,470
+  action                    890
+  other                      29
+  auth                       12
+  deauth                      4
+  disassoc                    4
+  reassoc_request             2
+  reassoc_response            1
+
+--- Top 10 most-leaked SSIDs (privacy concern) ---
+  Note: counts are leak EVENTS, not unique devices.
+  1619  University of Washington
+   654  eduroam
+    39  TMobileWingman
+    32  UW MPSK
+    26  54353076DCD2
+    25  HHC
+    25  DIRECT-
+    21  DIRECT-BMW 96084
+    12  HP-Print-90-LaserJet 1102
+    10  SDD Household
